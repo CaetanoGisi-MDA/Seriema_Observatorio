@@ -1,17 +1,5 @@
 [
   {
-    "link": "https://osociobio.org.br/sociobio-nas-urnas/sociobio-nas-urnas-das-eleicoes-a-construcao-de-um-novo-futuro-para-o-brasil-carta-aberta-do-coletivo-osociobio/?utm_source=rss&utm_medium=rss&utm_campaign=sociobio-nas-urnas-das-eleicoes-a-construcao-de-um-novo-futuro-para-o-brasil-carta-aberta-do-coletivo-osociobio",
-    "titulo": "Sociobio nas Urnas: das eleições à construção de um novo futuro para o Brasil Carta aberta do coletivo ÓSociobio",
-    "thumbnail": "https://osociobio.org.br/site/wp-content/uploads/2026/09/CARROSSEL-2-GERAL-1-1.jpg",
-    "resumo": "As eleições de 2026 reafirmam a importância da democracia e da participação política na construção do futuro que queremos para o Brasil. O post Sociobio nas Urnas: das eleições à construção de um novo futuro para o Brasil Carta aberta do coletivo ÓSociobio apareceu primeiro em ÓSócioBio .",
-    "data_publicacao": "2026-10-29T14:31:47+00:00",
-    "id": "f0339f1b5d97e5b2",
-    "fonte": "ÓSocioBio",
-    "site_id": "osociobio",
-    "grupo": "observatorio",
-    "data_captura": "2026-10-30T12:20:23.186936+00:00"
-  },
-  {
     "link": "https://observatoriodamineracao.com.br/projetos-minerais-que-ameacam-reserva-ambiental-no-sul-da-bahia-reunem-interesses-de-filho-de-trump-mineradora-australiana-e-empresa-vinculada-ao-banco-master/",
     "titulo": "Projetos minerais que ameaçam reserva ambiental no sul da Bahia reúnem interesses de filho de Trump, mineradora australiana e empresa vinculada ao Banco Master",
     "thumbnail": "https://observatoriodamineracao.com.br/wp-content/uploads/2026/10/cassuruba_futuri.jpg",
@@ -598,5 +586,17 @@
     "site_id": "sumauma",
     "grupo": "observatorio",
     "data_captura": "2026-11-27T16:19:12.378454+00:00"
+  },
+  {
+    "link": "https://ispn.org.br/nota-institucional/cop31-financiamento-climatico/",
+    "titulo": "Apoiar quem conserva a natureza é fundamental para enfrentar a crise climática",
+    "thumbnail": "https://ispn.org.br/wp-content/uploads/2026/11/20261105_180454-scaled.jpg",
+    "resumo": "Diante dos impasses nas negociações internacionais na COP31, ISPN reafirma a importância da cooperação multilateral, do financiamento para adaptação e do protagonismo dos povos e comunidades na construção de soluções climáticas",
+    "data_publicacao": "2026-11-27T19:52:32+00:00",
+    "id": "0815098b0206fd0f",
+    "fonte": "ISPN",
+    "site_id": "ispn",
+    "grupo": "observatorio",
+    "data_captura": "2026-11-28T15:12:40.531445+00:00"
   }
 ]
