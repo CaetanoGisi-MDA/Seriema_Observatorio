@@ -1,17 +1,5 @@
 [
   {
-    "link": "https://observatoriodamineracao.com.br/empresa-ligada-ao-filho-de-trump-tem-emprestimo-de-us-620-milhoes-anunciado-pelo-governo-dos-eua-e-parceria-com-mineradora-de-terras-raras-na-bahia/",
-    "titulo": "Empresa ligada ao filho de Trump tem empréstimo de US$ 620 milhões anunciado pelo governo dos EUA e parceria com mineradora de terras raras na Bahia",
-    "thumbnail": "https://observatoriodamineracao.com.br/wp-content/uploads/2026/11/infografico_emprestimo_logo_oficial_corrigida-936x1024.png",
-    "resumo": "ANÁLISE | O governo dos Estados Unidos comprometeu centenas de milhões de dólares para financiar uma fabricante de ímãs ligada a um fundo de investimentos de Donald Trump Jr. A operação, impulsionada pela Casa Branca, envolve uma empresa parceira da mineradora Energy Fuels, que controla projetos de terras raras no sul da Bahia, próximos a […] O post Empresa ligada ao filho de Trump tem empréstimo de US$ 620 milhões anunciado pelo governo dos EUA e parceria com mineradora de terras raras na Bahia apareceu primeiro em Observatório da Mineração .",
-    "data_publicacao": "2026-11-03T06:00:00+00:00",
-    "id": "7da1bdb51742350e",
-    "fonte": "Observatório da Mineração",
-    "site_id": "observatorio-da-mineracao",
-    "grupo": "observatorio",
-    "data_captura": "2026-11-03T13:48:03.069428+00:00"
-  },
-  {
     "link": "https://ispn.org.br/nota-institucional/ispn-repudia-violencia-contra-povos-indigenas-no-mato-grosso-do-sul-e-cobra-protecao-imediata-do-estado-brasileiro/",
     "titulo": "ISPN repudia violência contra povos indígenas no Mato Grosso do Sul e cobra proteção imediata do Estado brasileiro",
     "thumbnail": "https://ispn.org.br/wp-content/uploads/2026/11/Povos-indigenas-no-Acampamento-Terra-Livre-2026.png",
@@ -598,5 +586,29 @@
     "site_id": "sumauma",
     "grupo": "observatorio",
     "data_captura": "2026-12-02T01:32:31.236030+00:00"
+  },
+  {
+    "link": "https://observatoriodamineracao.com.br/o-custo-oculto-dos-chips-de-ia-mineradora-na-amazonia-presente-na-cadeia-de-big-techs-contamina-ha-anos-rios-dos-waimiri-atroari/",
+    "titulo": "O custo oculto dos chips de IA: mineradora na Amazônia presente na cadeia de big techs contamina há anos rios dos Waimiri-Atroari",
+    "thumbnail": "https://observatoriodamineracao.com.br/wp-content/uploads/2021/05/Waimiri-Atroari_Raphael-Alves-TJAM-21-1024x685-1.jpg",
+    "resumo": "Por Lúcio Lambranho e Maurício Angelo Em uma das pontas mais lucrativas da economia global está uma das maiores corporações de tecnologia do planeta, a Nvidia, produtora de microchips de última geração dos Estados Unidos, componentes usados em servidores da expansão massiva da inteligência artificial. A empresa está atualmente no centro de um escândalo de […] O post O custo oculto dos chips de IA: mineradora na Amazônia presente na cadeia de big techs contamina há anos rios dos Waimiri-Atroari apareceu primeiro em Observatório da Mineração .",
+    "data_publicacao": "2026-12-03T06:25:00+00:00",
+    "id": "5ad81ccbc40dfaa7",
+    "fonte": "Observatório da Mineração",
+    "site_id": "observatorio-da-mineracao",
+    "grupo": "observatorio",
+    "data_captura": "2026-12-03T06:31:11.716244+00:00"
+  },
+  {
+    "link": "https://ispn.org.br/noticia/conselhos-nacionais-protocolam-no-mma-mocao-pela-assinatura-do-decreto-de-regularizacao-dos-territorios-tradicionais/",
+    "titulo": "Conselhos nacionais protocolam no MMA moção pela assinatura do decreto de regularização dos territórios tradicionais",
+    "thumbnail": "https://ispn.org.br/wp-content/uploads/2026/12/Fellipe-Abreu-Correntina-2024-WEB-62.jpg",
+    "resumo": "Representantes da sociedade civil de quatro colegiados nacionais reivindicam a garantia dos direitos territoriais de povos e comunidades tradicionais como condição fundamental para a justiça climática, a soberania alimentar e o desenvolvimento sustentável",
+    "data_publicacao": "2026-12-02T14:04:16+00:00",
+    "id": "1b2a7fb0885638eb",
+    "fonte": "ISPN",
+    "site_id": "ispn",
+    "grupo": "observatorio",
+    "data_captura": "2026-12-03T06:31:12.937294+00:00"
   }
 ]

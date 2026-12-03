@@ -10,7 +10,7 @@
           "url_feed": "https://osociobio.org.br/feed/",
           "url_sitemap": "",
           "url_base": "https://osociobio.org.br",
-          "ultima_novidade": "2026-12-02T01:32:26.125494+00:00",
+          "ultima_novidade": "2026-12-03T06:31:09.357894+00:00",
           "alerta": false,
           "motivo_alerta": null
         },
@@ -21,7 +21,7 @@
           "url_feed": "https://oeco.org.br/author/observatorio-do-clima/feed/",
           "url_sitemap": "",
           "url_base": "https://oeco.org.br/source/observatorio-do-clima/",
-          "ultima_novidade": "2026-12-02T01:32:27.820996+00:00",
+          "ultima_novidade": "2026-12-03T06:31:10.994217+00:00",
           "alerta": false,
           "motivo_alerta": null
         },
@@ -32,7 +32,7 @@
           "url_feed": "https://observatoriodamineracao.com.br/feed/",
           "url_sitemap": "",
           "url_base": "https://observatoriodamineracao.com.br",
-          "ultima_novidade": "2026-12-02T01:32:28.380965+00:00",
+          "ultima_novidade": "2026-12-03T06:31:11.716265+00:00",
           "alerta": false,
           "motivo_alerta": null
         },
@@ -43,7 +43,7 @@
           "url_feed": "https://ispn.org.br/feed/",
           "url_sitemap": "",
           "url_base": "https://ispn.org.br",
-          "ultima_novidade": "2026-11-28T15:12:40.531461+00:00",
+          "ultima_novidade": "2026-12-03T06:31:12.937312+00:00",
           "alerta": false,
           "motivo_alerta": null
         },
@@ -77,7 +77,8 @@
         "2026-07",
         "2026-08",
         "2026-09",
-        "2026-10"
+        "2026-10",
+        "2026-11"
       ]
     }
   }
