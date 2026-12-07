@@ -1,17 +1,5 @@
 [
   {
-    "link": "https://sumauma.com/jbs-desmatamento-e-amazonia-historias-que-o-discurso-oficial-da-industria-de-carne-nao-conta/",
-    "titulo": "JBS, desmatamento e Amazônia: histórias que o discurso oficial da indústria de carne não conta",
-    "thumbnail": "https://s3.amazonaws.com/wp-sumauma.com/wp-content/uploads/2026/11/04134818/03.jbs_cadaver.webp",
-    "resumo": "Escute agora: investigação exclusiva mostra como um frigorífico da multinacional, no Pará, recebeu gado de fazendas onde a área desmatada equivale ao tamanho da cidade de Paris",
-    "data_publicacao": "2026-11-07T06:20:10+00:00",
-    "id": "95cfb7e7825ecdb5",
-    "fonte": "Sumaúma",
-    "site_id": "sumauma",
-    "grupo": "observatorio",
-    "data_captura": "2026-11-07T12:38:25.844411+00:00"
-  },
-  {
     "link": "https://sumauma.com/chao-de-murmurios-a-guerra-permanente-contra-defensores-indigenas-que-a-estatistica-nao-conta/",
     "titulo": "Chão de murmúrios: a guerra permanente contra defensores indígenas que a estatística não conta",
     "thumbnail": "https://s3.amazonaws.com/wp-sumauma.com/wp-content/uploads/2026/11/05142750/01.Defensores_abreSemMold.webp",
@@ -562,5 +550,17 @@
     "site_id": "sumauma",
     "grupo": "observatorio",
     "data_captura": "2026-12-04T14:28:47.211017+00:00"
+  },
+  {
+    "link": "https://sumauma.com/para-entender-o-el-nino/",
+    "titulo": "Para entender o El Niño",
+    "thumbnail": "https://s3.amazonaws.com/wp-sumauma.com/wp-content/uploads/2026/12/04145536/abre-1.webp",
+    "resumo": "Como um fenômeno da natureza, agravado pelo aquecimento global e pela ação humana, ameaça nossa casa-planeta",
+    "data_publicacao": "2026-12-07T10:00:35+00:00",
+    "id": "d9d3207629717a65",
+    "fonte": "Sumaúma",
+    "site_id": "sumauma",
+    "grupo": "observatorio",
+    "data_captura": "2026-12-07T18:43:46.057260+00:00"
   }
 ]
