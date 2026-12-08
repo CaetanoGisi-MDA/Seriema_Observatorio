@@ -562,5 +562,29 @@
     "site_id": "sumauma",
     "grupo": "observatorio",
     "data_captura": "2026-12-07T18:43:46.057260+00:00"
+  },
+  {
+    "link": "https://ispn.org.br/noticia/entre-universidade-territorio-e-direitos-os-debates-do-xiii-encontro-nacional-dos-estudantes-indigenas/",
+    "titulo": "Entre universidade, território e direitos: os debates do XIII Encontro Nacional dos Estudantes Indígenas",
+    "thumbnail": "https://ispn.org.br/wp-content/uploads/2026/12/Karolaine-Kotiria-scaled-e1796671528670-1024x735.jpeg",
+    "resumo": "Encontro reuniu estudantes indígenas de diferentes regiões do Brasil para debater a permanência universitária, a produção científica indígena e as lutas em defesa dos direitos e territórios indígenas",
+    "data_publicacao": "2026-12-07T19:28:24+00:00",
+    "id": "8ca6807accfba806",
+    "fonte": "ISPN",
+    "site_id": "ispn",
+    "grupo": "observatorio",
+    "data_captura": "2026-12-08T17:49:46.077255+00:00"
+  },
+  {
+    "link": "https://sumauma.com/escute-agora-na-mao-do-branco-fogo-e-destruicao/",
+    "titulo": "Escute agora: ‘Na mão do branco, fogo é destruição’",
+    "thumbnail": "https://s3.amazonaws.com/wp-sumauma.com/wp-content/uploads/2026/11/18115922/03_Fogo-AlterIMG_8038.webp",
+    "resumo": "O cacique Osmar Borari conversou com o jornalista-floresta Darlon Neres em Alter do Chão, onde os incêndios sufocam vidas, destroem territórios, nascentes e lugares sagrados e impedem modos de viver",
+    "data_publicacao": "2026-12-07T21:05:42+00:00",
+    "id": "bbd77b9b9b01f62e",
+    "fonte": "Sumaúma",
+    "site_id": "sumauma",
+    "grupo": "observatorio",
+    "data_captura": "2026-12-08T17:49:48.218259+00:00"
   }
 ]
